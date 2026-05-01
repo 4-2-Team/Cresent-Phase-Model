@@ -1,0 +1,24 @@
+from ultralytics import YOLO
+import os
+
+def train_model():
+    # Load a pretrained YOLOv8n model
+    model = YOLO('yolov8n.pt')
+
+    # Train the model
+    # We use mps for Mac GPU acceleration
+    # We'll start with 25 epochs for a quick verification
+    results = model.train(
+        data='crescent_dataset/data.yaml',
+        epochs=100,
+        imgsz=640,
+        device='mps',
+        project='crescent_moon_training',
+        name='v1_quick_test'
+    )
+    
+    print("Training complete!")
+    print(f"Results saved to: {results.save_dir}")
+
+if __name__ == "__main__":
+    train_model()
