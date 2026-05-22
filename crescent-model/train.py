@@ -7,7 +7,7 @@ def train_model():
 
     # Train the model
     # We use mps for Mac GPU acceleration
-    # We'll start with 25 epochs for a quick verification
+    # 25 epoch didn't do well, trained with 100 epoch
     results = model.train(
         data='crescent_dataset/data.yaml',
         epochs=100,
@@ -22,3 +22,5 @@ def train_model():
 
 if __name__ == "__main__":
     train_model()
+
+# update: done
