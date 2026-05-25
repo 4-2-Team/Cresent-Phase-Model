@@ -8,7 +8,7 @@ MAX_IMAGES = 200
 os.makedirs(SAVE_FOLDER, exist_ok=True)
 
 url = f"https://images-api.nasa.gov/search?q={QUERY}&media_type=image"
--
+
 response = requests.get(url)
 data = response.json()
 

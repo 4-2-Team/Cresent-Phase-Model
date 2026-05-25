@@ -4,7 +4,7 @@ import glob
 
 # 1. Load your newly trained model
 # Note: we use the 'best.pt' weights that training just created
-model_path = 'runs/detect/crescent_moon_training/v1_quick_test-3/weights/best.pt'
+model_path = 'models/crescent_moon_v1.pt'
 model = YOLO(model_path)
 
 # 2. Run detection on all images in the test folder
