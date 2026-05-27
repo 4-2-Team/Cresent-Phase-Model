@@ -14,8 +14,8 @@ if not test_images:
 else:
     print(f"Running detection on {len(test_images)} images...")
 
-    # 3. Run Inference on the entire folder
-    results = model.predict(source='crescent_dataset/images/test/', save=True, project='crescent_moon_detections', name='final_test_batch')
+    # 3. Run Inference on the entire folder with tuned NMS (conf=0.5, iou=0.45)
+    results = model.predict(source='crescent_dataset/images/test/', save=True, project='crescent_moon_detections', name='final_test_batch', conf=0.5, iou=0.45)
 
     print(f"Detection complete! Check all results in: runs/detect/crescent_moon_detections/final_test_batch")
 
