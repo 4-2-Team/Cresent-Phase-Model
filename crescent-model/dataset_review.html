@@ -1,0 +1,985 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Dataset Auto-Label Review</title>
+    <style>
+        body { font-family: sans-serif; background-color: #121212; color: #fff; padding: 20px; }
+        h1 { text-align: center; }
+        .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 20px; }
+        .card { background-color: #1e1e1e; border-radius: 8px; padding: 10px; text-align: center; border: 1px solid #333; }
+        .card img { max-width: 100%; border-radius: 4px; height: 200px; object-fit: contain; }
+        .conf { font-weight: bold; margin-top: 10px; }
+        .clean { color: #4caf50; }
+        .warning { color: #ff9800; }
+        .background { color: #9e9e9e; }
+    </style>
+</head>
+<body>
+    <h1>Dataset Auto-Label Review Gallery</h1>
+    <p style="text-align: center;">Review auto-labeled crescent moons. Delete any incorrect files from <code>raw_images/new_downloads/</code>.</p>
+    <div class="grid">
+
+        <div class="card">
+            <img src="raw_images/review_display/new_moon_0691.jpg" alt="new_moon_0691.jpg">
+            <div class="conf background">Background (No Moon)</div>
+            <div style="font-size: 11px; margin-top: 5px; color: #aaa;">new_moon_0691.jpg</div>
+        </div>
+    
+        <div class="card">
+            <img src="raw_images/review_display/new_moon_0685.jpg" alt="new_moon_0685.jpg">
+            <div class="conf background">Background (No Moon)</div>
+            <div style="font-size: 11px; margin-top: 5px; color: #aaa;">new_moon_0685.jpg</div>
+        </div>
+    
+        <div class="card">
+            <img src="raw_images/review_display/new_moon_0652.jpg" alt="new_moon_0652.jpg">
+            <div class="conf background">Background (No Moon)</div>
+            <div style="font-size: 11px; margin-top: 5px; color: #aaa;">new_moon_0652.jpg</div>
+        </div>
+    
+        <div class="card">
+            <img src="raw_images/review_display/new_moon_0646.jpg" alt="new_moon_0646.jpg">
+            <div class="conf warning">Detected (Conf: 0.68)</div>
+            <div style="font-size: 11px; margin-top: 5px; color: #aaa;">new_moon_0646.jpg</div>
+        </div>
+    
+        <div class="card">
+            <img src="raw_images/review_display/new_moon_0726.jpg" alt="new_moon_0726.jpg">
+            <div class="conf background">Background (No Moon)</div>
+            <div style="font-size: 11px; margin-top: 5px; color: #aaa;">new_moon_0726.jpg</div>
+        </div>
+    
+        <div class="card">
+            <img src="raw_images/review_display/new_moon_0732.jpg" alt="new_moon_0732.jpg">
+            <div class="conf background">Background (No Moon)</div>
+            <div style="font-size: 11px; margin-top: 5px; color: #aaa;">new_moon_0732.jpg</div>
+        </div>
+    
+        <div class="card">
+            <img src="raw_images/review_display/new_moon_0727.jpg" alt="new_moon_0727.jpg">
+            <div class="conf background">Background (No Moon)</div>
+            <div style="font-size: 11px; margin-top: 5px; color: #aaa;">new_moon_0727.jpg</div>
+        </div>
+    
+        <div class="card">
+            <img src="raw_images/review_display/new_moon_0647.jpg" alt="new_moon_0647.jpg">
+            <div class="conf warning">Detected (Conf: 0.67)</div>
+            <div style="font-size: 11px; margin-top: 5px; color: #aaa;">new_moon_0647.jpg</div>
+        </div>
+    
+        <div class="card">
+            <img src="raw_images/review_display/new_moon_0653.jpg" alt="new_moon_0653.jpg">
+            <div class="conf background">Background (No Moon)</div>
+            <div style="font-size: 11px; margin-top: 5px; color: #aaa;">new_moon_0653.jpg</div>
+        </div>
+    
+        <div class="card">
+            <img src="raw_images/review_display/new_moon_0684.jpg" alt="new_moon_0684.jpg">
+            <div class="conf background">Background (No Moon)</div>
+            <div style="font-size: 11px; margin-top: 5px; color: #aaa;">new_moon_0684.jpg</div>
+        </div>
+    
+        <div class="card">
+            <img src="raw_images/review_display/new_moon_0690.jpg" alt="new_moon_0690.jpg">
+            <div class="conf background">Background (No Moon)</div>
+            <div style="font-size: 11px; margin-top: 5px; color: #aaa;">new_moon_0690.jpg</div>
+        </div>
+    
+        <div class="card">
+            <img src="raw_images/review_display/new_moon_0686.jpg" alt="new_moon_0686.jpg">
+            <div class="conf clean">Detected (Conf: 0.93)</div>
+            <div style="font-size: 11px; margin-top: 5px; color: #aaa;">new_moon_0686.jpg</div>
+        </div>
+    
+        <div class="card">
+            <img src="raw_images/review_display/new_moon_0692.jpg" alt="new_moon_0692.jpg">
+            <div class="conf clean">Detected (Conf: 0.94)</div>
+            <div style="font-size: 11px; margin-top: 5px; color: #aaa;">new_moon_0692.jpg</div>
+        </div>
+    
+        <div class="card">
+            <img src="raw_images/review_display/new_moon_0679.jpg" alt="new_moon_0679.jpg">
+            <div class="conf background">Background (No Moon)</div>
+            <div style="font-size: 11px; margin-top: 5px; color: #aaa;">new_moon_0679.jpg</div>
+        </div>
+    
+        <div class="card">
+            <img src="raw_images/review_display/new_moon_0645.jpg" alt="new_moon_0645.jpg">
+            <div class="conf background">Background (No Moon)</div>
+            <div style="font-size: 11px; margin-top: 5px; color: #aaa;">new_moon_0645.jpg</div>
+        </div>
+    
+        <div class="card">
+            <img src="raw_images/review_display/new_moon_0651.jpg" alt="new_moon_0651.jpg">
+            <div class="conf background">Background (No Moon)</div>
+            <div style="font-size: 11px; margin-top: 5px; color: #aaa;">new_moon_0651.jpg</div>
+        </div>
+    
+        <div class="card">
+            <img src="raw_images/review_display/new_moon_0719.jpg" alt="new_moon_0719.jpg">
+            <div class="conf background">Background (No Moon)</div>
+            <div style="font-size: 11px; margin-top: 5px; color: #aaa;">new_moon_0719.jpg</div>
+        </div>
+    
+        <div class="card">
+            <img src="raw_images/review_display/new_moon_0731.jpg" alt="new_moon_0731.jpg">
+            <div class="conf clean">Detected (Conf: 0.91)</div>
+            <div style="font-size: 11px; margin-top: 5px; color: #aaa;">new_moon_0731.jpg</div>
+        </div>
+    
+        <div class="card">
+            <img src="raw_images/review_display/new_moon_0725.jpg" alt="new_moon_0725.jpg">
+            <div class="conf background">Background (No Moon)</div>
+            <div style="font-size: 11px; margin-top: 5px; color: #aaa;">new_moon_0725.jpg</div>
+        </div>
+    
+        <div class="card">
+            <img src="raw_images/review_display/new_moon_0724.jpg" alt="new_moon_0724.jpg">
+            <div class="conf background">Background (No Moon)</div>
+            <div style="font-size: 11px; margin-top: 5px; color: #aaa;">new_moon_0724.jpg</div>
+        </div>
+    
+        <div class="card">
+            <img src="raw_images/review_display/new_moon_0730.jpg" alt="new_moon_0730.jpg">
+            <div class="conf background">Background (No Moon)</div>
+            <div style="font-size: 11px; margin-top: 5px; color: #aaa;">new_moon_0730.jpg</div>
+        </div>
+    
+        <div class="card">
+            <img src="raw_images/review_display/new_moon_0718.jpg" alt="new_moon_0718.jpg">
+            <div class="conf background">Background (No Moon)</div>
+            <div style="font-size: 11px; margin-top: 5px; color: #aaa;">new_moon_0718.jpg</div>
+        </div>
+    
+        <div class="card">
+            <img src="raw_images/review_display/new_moon_0650.jpg" alt="new_moon_0650.jpg">
+            <div class="conf background">Background (No Moon)</div>
+            <div style="font-size: 11px; margin-top: 5px; color: #aaa;">new_moon_0650.jpg</div>
+        </div>
+    
+        <div class="card">
+            <img src="raw_images/review_display/new_moon_0644.jpg" alt="new_moon_0644.jpg">
+            <div class="conf background">Background (No Moon)</div>
+            <div style="font-size: 11px; margin-top: 5px; color: #aaa;">new_moon_0644.jpg</div>
+        </div>
+    
+        <div class="card">
+            <img src="raw_images/review_display/new_moon_0678.jpg" alt="new_moon_0678.jpg">
+            <div class="conf background">Background (No Moon)</div>
+            <div style="font-size: 11px; margin-top: 5px; color: #aaa;">new_moon_0678.jpg</div>
+        </div>
+    
+        <div class="card">
+            <img src="raw_images/review_display/new_moon_0693.jpg" alt="new_moon_0693.jpg">
+            <div class="conf clean">Detected (Conf: 0.91)</div>
+            <div style="font-size: 11px; margin-top: 5px; color: #aaa;">new_moon_0693.jpg</div>
+        </div>
+    
+        <div class="card">
+            <img src="raw_images/review_display/new_moon_0687.jpg" alt="new_moon_0687.jpg">
+            <div class="conf background">Background (No Moon)</div>
+            <div style="font-size: 11px; margin-top: 5px; color: #aaa;">new_moon_0687.jpg</div>
+        </div>
+    
+        <div class="card">
+            <img src="raw_images/review_display/new_moon_0683.jpg" alt="new_moon_0683.jpg">
+            <div class="conf warning">Detected (Conf: 0.64)</div>
+            <div style="font-size: 11px; margin-top: 5px; color: #aaa;">new_moon_0683.jpg</div>
+        </div>
+    
+        <div class="card">
+            <img src="raw_images/review_display/new_moon_0697.jpg" alt="new_moon_0697.jpg">
+            <div class="conf background">Background (No Moon)</div>
+            <div style="font-size: 11px; margin-top: 5px; color: #aaa;">new_moon_0697.jpg</div>
+        </div>
+    
+        <div class="card">
+            <img src="raw_images/review_display/new_moon_0640.jpg" alt="new_moon_0640.jpg">
+            <div class="conf background">Background (No Moon)</div>
+            <div style="font-size: 11px; margin-top: 5px; color: #aaa;">new_moon_0640.jpg</div>
+        </div>
+    
+        <div class="card">
+            <img src="raw_images/review_display/new_moon_0654.jpg" alt="new_moon_0654.jpg">
+            <div class="conf background">Background (No Moon)</div>
+            <div style="font-size: 11px; margin-top: 5px; color: #aaa;">new_moon_0654.jpg</div>
+        </div>
+    
+        <div class="card">
+            <img src="raw_images/review_display/new_moon_0668.jpg" alt="new_moon_0668.jpg">
+            <div class="conf background">Background (No Moon)</div>
+            <div style="font-size: 11px; margin-top: 5px; color: #aaa;">new_moon_0668.jpg</div>
+        </div>
+    
+        <div class="card">
+            <img src="raw_images/review_display/new_moon_0720.jpg" alt="new_moon_0720.jpg">
+            <div class="conf background">Background (No Moon)</div>
+            <div style="font-size: 11px; margin-top: 5px; color: #aaa;">new_moon_0720.jpg</div>
+        </div>
+    
+        <div class="card">
+            <img src="raw_images/review_display/new_moon_0708.jpg" alt="new_moon_0708.jpg">
+            <div class="conf background">Background (No Moon)</div>
+            <div style="font-size: 11px; margin-top: 5px; color: #aaa;">new_moon_0708.jpg</div>
+        </div>
+    
+        <div class="card">
+            <img src="raw_images/review_display/new_moon_0709.jpg" alt="new_moon_0709.jpg">
+            <div class="conf background">Background (No Moon)</div>
+            <div style="font-size: 11px; margin-top: 5px; color: #aaa;">new_moon_0709.jpg</div>
+        </div>
+    
+        <div class="card">
+            <img src="raw_images/review_display/new_moon_0721.jpg" alt="new_moon_0721.jpg">
+            <div class="conf background">Background (No Moon)</div>
+            <div style="font-size: 11px; margin-top: 5px; color: #aaa;">new_moon_0721.jpg</div>
+        </div>
+    
+        <div class="card">
+            <img src="raw_images/review_display/new_moon_0669.jpg" alt="new_moon_0669.jpg">
+            <div class="conf background">Background (No Moon)</div>
+            <div style="font-size: 11px; margin-top: 5px; color: #aaa;">new_moon_0669.jpg</div>
+        </div>
+    
+        <div class="card">
+            <img src="raw_images/review_display/new_moon_0655.jpg" alt="new_moon_0655.jpg">
+            <div class="conf background">Background (No Moon)</div>
+            <div style="font-size: 11px; margin-top: 5px; color: #aaa;">new_moon_0655.jpg</div>
+        </div>
+    
+        <div class="card">
+            <img src="raw_images/review_display/new_moon_0641.jpg" alt="new_moon_0641.jpg">
+            <div class="conf background">Background (No Moon)</div>
+            <div style="font-size: 11px; margin-top: 5px; color: #aaa;">new_moon_0641.jpg</div>
+        </div>
+    
+        <div class="card">
+            <img src="raw_images/review_display/new_moon_0696.jpg" alt="new_moon_0696.jpg">
+            <div class="conf background">Background (No Moon)</div>
+            <div style="font-size: 11px; margin-top: 5px; color: #aaa;">new_moon_0696.jpg</div>
+        </div>
+    
+        <div class="card">
+            <img src="raw_images/review_display/new_moon_0682.jpg" alt="new_moon_0682.jpg">
+            <div class="conf background">Background (No Moon)</div>
+            <div style="font-size: 11px; margin-top: 5px; color: #aaa;">new_moon_0682.jpg</div>
+        </div>
+    
+        <div class="card">
+            <img src="raw_images/review_display/new_moon_0694.jpg" alt="new_moon_0694.jpg">
+            <div class="conf warning">Detected (Conf: 0.64)</div>
+            <div style="font-size: 11px; margin-top: 5px; color: #aaa;">new_moon_0694.jpg</div>
+        </div>
+    
+        <div class="card">
+            <img src="raw_images/review_display/new_moon_0680.jpg" alt="new_moon_0680.jpg">
+            <div class="conf background">Background (No Moon)</div>
+            <div style="font-size: 11px; margin-top: 5px; color: #aaa;">new_moon_0680.jpg</div>
+        </div>
+    
+        <div class="card">
+            <img src="raw_images/review_display/new_moon_0657.jpg" alt="new_moon_0657.jpg">
+            <div class="conf background">Background (No Moon)</div>
+            <div style="font-size: 11px; margin-top: 5px; color: #aaa;">new_moon_0657.jpg</div>
+        </div>
+    
+        <div class="card">
+            <img src="raw_images/review_display/new_moon_0643.jpg" alt="new_moon_0643.jpg">
+            <div class="conf background">Background (No Moon)</div>
+            <div style="font-size: 11px; margin-top: 5px; color: #aaa;">new_moon_0643.jpg</div>
+        </div>
+    
+        <div class="card">
+            <img src="raw_images/review_display/new_moon_0723.jpg" alt="new_moon_0723.jpg">
+            <div class="conf background">Background (No Moon)</div>
+            <div style="font-size: 11px; margin-top: 5px; color: #aaa;">new_moon_0723.jpg</div>
+        </div>
+    
+        <div class="card">
+            <img src="raw_images/review_display/new_moon_0722.jpg" alt="new_moon_0722.jpg">
+            <div class="conf background">Background (No Moon)</div>
+            <div style="font-size: 11px; margin-top: 5px; color: #aaa;">new_moon_0722.jpg</div>
+        </div>
+    
+        <div class="card">
+            <img src="raw_images/review_display/new_moon_0642.jpg" alt="new_moon_0642.jpg">
+            <div class="conf background">Background (No Moon)</div>
+            <div style="font-size: 11px; margin-top: 5px; color: #aaa;">new_moon_0642.jpg</div>
+        </div>
+    
+        <div class="card">
+            <img src="raw_images/review_display/new_moon_0656.jpg" alt="new_moon_0656.jpg">
+            <div class="conf clean">Detected (Conf: 0.93)</div>
+            <div style="font-size: 11px; margin-top: 5px; color: #aaa;">new_moon_0656.jpg</div>
+        </div>
+    
+        <div class="card">
+            <img src="raw_images/review_display/new_moon_0681.jpg" alt="new_moon_0681.jpg">
+            <div class="conf background">Background (No Moon)</div>
+            <div style="font-size: 11px; margin-top: 5px; color: #aaa;">new_moon_0681.jpg</div>
+        </div>
+    
+        <div class="card">
+            <img src="raw_images/review_display/new_moon_0695.jpg" alt="new_moon_0695.jpg">
+            <div class="conf background">Background (No Moon)</div>
+            <div style="font-size: 11px; margin-top: 5px; color: #aaa;">new_moon_0695.jpg</div>
+        </div>
+    
+        <div class="card">
+            <img src="raw_images/review_display/new_moon_0619.jpg" alt="new_moon_0619.jpg">
+            <div class="conf background">Background (No Moon)</div>
+            <div style="font-size: 11px; margin-top: 5px; color: #aaa;">new_moon_0619.jpg</div>
+        </div>
+    
+        <div class="card">
+            <img src="raw_images/review_display/new_moon_0631.jpg" alt="new_moon_0631.jpg">
+            <div class="conf background">Background (No Moon)</div>
+            <div style="font-size: 11px; margin-top: 5px; color: #aaa;">new_moon_0631.jpg</div>
+        </div>
+    
+        <div class="card">
+            <img src="raw_images/review_display/new_moon_0625.jpg" alt="new_moon_0625.jpg">
+            <div class="conf background">Background (No Moon)</div>
+            <div style="font-size: 11px; margin-top: 5px; color: #aaa;">new_moon_0625.jpg</div>
+        </div>
+    
+        <div class="card">
+            <img src="raw_images/review_display/new_moon_0584.jpg" alt="new_moon_0584.jpg">
+            <div class="conf background">Background (No Moon)</div>
+            <div style="font-size: 11px; margin-top: 5px; color: #aaa;">new_moon_0584.jpg</div>
+        </div>
+    
+        <div class="card">
+            <img src="raw_images/review_display/new_moon_0590.jpg" alt="new_moon_0590.jpg">
+            <div class="conf background">Background (No Moon)</div>
+            <div style="font-size: 11px; margin-top: 5px; color: #aaa;">new_moon_0590.jpg</div>
+        </div>
+    
+        <div class="card">
+            <img src="raw_images/review_display/new_moon_0591.jpg" alt="new_moon_0591.jpg">
+            <div class="conf clean">Detected (Conf: 0.76)</div>
+            <div style="font-size: 11px; margin-top: 5px; color: #aaa;">new_moon_0591.jpg</div>
+        </div>
+    
+        <div class="card">
+            <img src="raw_images/review_display/new_moon_0585.jpg" alt="new_moon_0585.jpg">
+            <div class="conf background">Background (No Moon)</div>
+            <div style="font-size: 11px; margin-top: 5px; color: #aaa;">new_moon_0585.jpg</div>
+        </div>
+    
+        <div class="card">
+            <img src="raw_images/review_display/new_moon_0624.jpg" alt="new_moon_0624.jpg">
+            <div class="conf background">Background (No Moon)</div>
+            <div style="font-size: 11px; margin-top: 5px; color: #aaa;">new_moon_0624.jpg</div>
+        </div>
+    
+        <div class="card">
+            <img src="raw_images/review_display/new_moon_0630.jpg" alt="new_moon_0630.jpg">
+            <div class="conf background">Background (No Moon)</div>
+            <div style="font-size: 11px; margin-top: 5px; color: #aaa;">new_moon_0630.jpg</div>
+        </div>
+    
+        <div class="card">
+            <img src="raw_images/review_display/new_moon_0618.jpg" alt="new_moon_0618.jpg">
+            <div class="conf background">Background (No Moon)</div>
+            <div style="font-size: 11px; margin-top: 5px; color: #aaa;">new_moon_0618.jpg</div>
+        </div>
+    
+        <div class="card">
+            <img src="raw_images/review_display/new_moon_0626.jpg" alt="new_moon_0626.jpg">
+            <div class="conf background">Background (No Moon)</div>
+            <div style="font-size: 11px; margin-top: 5px; color: #aaa;">new_moon_0626.jpg</div>
+        </div>
+    
+        <div class="card">
+            <img src="raw_images/review_display/new_moon_0632.jpg" alt="new_moon_0632.jpg">
+            <div class="conf background">Background (No Moon)</div>
+            <div style="font-size: 11px; margin-top: 5px; color: #aaa;">new_moon_0632.jpg</div>
+        </div>
+    
+        <div class="card">
+            <img src="raw_images/review_display/new_moon_0593.jpg" alt="new_moon_0593.jpg">
+            <div class="conf background">Background (No Moon)</div>
+            <div style="font-size: 11px; margin-top: 5px; color: #aaa;">new_moon_0593.jpg</div>
+        </div>
+    
+        <div class="card">
+            <img src="raw_images/review_display/new_moon_0587.jpg" alt="new_moon_0587.jpg">
+            <div class="conf clean">Detected (Conf: 0.81)</div>
+            <div style="font-size: 11px; margin-top: 5px; color: #aaa;">new_moon_0587.jpg</div>
+        </div>
+    
+        <div class="card">
+            <img src="raw_images/review_display/new_moon_0578.jpg" alt="new_moon_0578.jpg">
+            <div class="conf background">Background (No Moon)</div>
+            <div style="font-size: 11px; margin-top: 5px; color: #aaa;">new_moon_0578.jpg</div>
+        </div>
+    
+        <div class="card">
+            <img src="raw_images/review_display/new_moon_0579.jpg" alt="new_moon_0579.jpg">
+            <div class="conf background">Background (No Moon)</div>
+            <div style="font-size: 11px; margin-top: 5px; color: #aaa;">new_moon_0579.jpg</div>
+        </div>
+    
+        <div class="card">
+            <img src="raw_images/review_display/new_moon_0586.jpg" alt="new_moon_0586.jpg">
+            <div class="conf warning">Detected (Conf: 0.66)</div>
+            <div style="font-size: 11px; margin-top: 5px; color: #aaa;">new_moon_0586.jpg</div>
+        </div>
+    
+        <div class="card">
+            <img src="raw_images/review_display/new_moon_0592.jpg" alt="new_moon_0592.jpg">
+            <div class="conf clean">Detected (Conf: 0.81)</div>
+            <div style="font-size: 11px; margin-top: 5px; color: #aaa;">new_moon_0592.jpg</div>
+        </div>
+    
+        <div class="card">
+            <img src="raw_images/review_display/new_moon_0633.jpg" alt="new_moon_0633.jpg">
+            <div class="conf background">Background (No Moon)</div>
+            <div style="font-size: 11px; margin-top: 5px; color: #aaa;">new_moon_0633.jpg</div>
+        </div>
+    
+        <div class="card">
+            <img src="raw_images/review_display/new_moon_0627.jpg" alt="new_moon_0627.jpg">
+            <div class="conf background">Background (No Moon)</div>
+            <div style="font-size: 11px; margin-top: 5px; color: #aaa;">new_moon_0627.jpg</div>
+        </div>
+    
+        <div class="card">
+            <img src="raw_images/review_display/new_moon_0623.jpg" alt="new_moon_0623.jpg">
+            <div class="conf background">Background (No Moon)</div>
+            <div style="font-size: 11px; margin-top: 5px; color: #aaa;">new_moon_0623.jpg</div>
+        </div>
+    
+        <div class="card">
+            <img src="raw_images/review_display/new_moon_0637.jpg" alt="new_moon_0637.jpg">
+            <div class="conf background">Background (No Moon)</div>
+            <div style="font-size: 11px; margin-top: 5px; color: #aaa;">new_moon_0637.jpg</div>
+        </div>
+    
+        <div class="card">
+            <img src="raw_images/review_display/new_moon_0596.jpg" alt="new_moon_0596.jpg">
+            <div class="conf clean">Detected (Conf: 0.85)</div>
+            <div style="font-size: 11px; margin-top: 5px; color: #aaa;">new_moon_0596.jpg</div>
+        </div>
+    
+        <div class="card">
+            <img src="raw_images/review_display/new_moon_0582.jpg" alt="new_moon_0582.jpg">
+            <div class="conf background">Background (No Moon)</div>
+            <div style="font-size: 11px; margin-top: 5px; color: #aaa;">new_moon_0582.jpg</div>
+        </div>
+    
+        <div class="card">
+            <img src="raw_images/review_display/new_moon_0583.jpg" alt="new_moon_0583.jpg">
+            <div class="conf warning">Detected (Conf: 0.60)</div>
+            <div style="font-size: 11px; margin-top: 5px; color: #aaa;">new_moon_0583.jpg</div>
+        </div>
+    
+        <div class="card">
+            <img src="raw_images/review_display/new_moon_0597.jpg" alt="new_moon_0597.jpg">
+            <div class="conf background">Background (No Moon)</div>
+            <div style="font-size: 11px; margin-top: 5px; color: #aaa;">new_moon_0597.jpg</div>
+        </div>
+    
+        <div class="card">
+            <img src="raw_images/review_display/new_moon_0636.jpg" alt="new_moon_0636.jpg">
+            <div class="conf background">Background (No Moon)</div>
+            <div style="font-size: 11px; margin-top: 5px; color: #aaa;">new_moon_0636.jpg</div>
+        </div>
+    
+        <div class="card">
+            <img src="raw_images/review_display/new_moon_0622.jpg" alt="new_moon_0622.jpg">
+            <div class="conf background">Background (No Moon)</div>
+            <div style="font-size: 11px; margin-top: 5px; color: #aaa;">new_moon_0622.jpg</div>
+        </div>
+    
+        <div class="card">
+            <img src="raw_images/review_display/new_moon_0634.jpg" alt="new_moon_0634.jpg">
+            <div class="conf background">Background (No Moon)</div>
+            <div style="font-size: 11px; margin-top: 5px; color: #aaa;">new_moon_0634.jpg</div>
+        </div>
+    
+        <div class="card">
+            <img src="raw_images/review_display/new_moon_0620.jpg" alt="new_moon_0620.jpg">
+            <div class="conf background">Background (No Moon)</div>
+            <div style="font-size: 11px; margin-top: 5px; color: #aaa;">new_moon_0620.jpg</div>
+        </div>
+    
+        <div class="card">
+            <img src="raw_images/review_display/new_moon_0608.jpg" alt="new_moon_0608.jpg">
+            <div class="conf background">Background (No Moon)</div>
+            <div style="font-size: 11px; margin-top: 5px; color: #aaa;">new_moon_0608.jpg</div>
+        </div>
+    
+        <div class="card">
+            <img src="raw_images/review_display/new_moon_0581.jpg" alt="new_moon_0581.jpg">
+            <div class="conf background">Background (No Moon)</div>
+            <div style="font-size: 11px; margin-top: 5px; color: #aaa;">new_moon_0581.jpg</div>
+        </div>
+    
+        <div class="card">
+            <img src="raw_images/review_display/new_moon_0595.jpg" alt="new_moon_0595.jpg">
+            <div class="conf clean">Detected (Conf: 0.91)</div>
+            <div style="font-size: 11px; margin-top: 5px; color: #aaa;">new_moon_0595.jpg</div>
+        </div>
+    
+        <div class="card">
+            <img src="raw_images/review_display/new_moon_0594.jpg" alt="new_moon_0594.jpg">
+            <div class="conf background">Background (No Moon)</div>
+            <div style="font-size: 11px; margin-top: 5px; color: #aaa;">new_moon_0594.jpg</div>
+        </div>
+    
+        <div class="card">
+            <img src="raw_images/review_display/new_moon_0580.jpg" alt="new_moon_0580.jpg">
+            <div class="conf background">Background (No Moon)</div>
+            <div style="font-size: 11px; margin-top: 5px; color: #aaa;">new_moon_0580.jpg</div>
+        </div>
+    
+        <div class="card">
+            <img src="raw_images/review_display/new_moon_0609.jpg" alt="new_moon_0609.jpg">
+            <div class="conf background">Background (No Moon)</div>
+            <div style="font-size: 11px; margin-top: 5px; color: #aaa;">new_moon_0609.jpg</div>
+        </div>
+    
+        <div class="card">
+            <img src="raw_images/review_display/new_moon_0621.jpg" alt="new_moon_0621.jpg">
+            <div class="conf background">Background (No Moon)</div>
+            <div style="font-size: 11px; margin-top: 5px; color: #aaa;">new_moon_0621.jpg</div>
+        </div>
+    
+        <div class="card">
+            <img src="raw_images/review_display/new_moon_0635.jpg" alt="new_moon_0635.jpg">
+            <div class="conf clean">Detected (Conf: 0.94)</div>
+            <div style="font-size: 11px; margin-top: 5px; color: #aaa;">new_moon_0635.jpg</div>
+        </div>
+    
+        <div class="card">
+            <img src="raw_images/review_display/new_moon_0638.jpg" alt="new_moon_0638.jpg">
+            <div class="conf background">Background (No Moon)</div>
+            <div style="font-size: 11px; margin-top: 5px; color: #aaa;">new_moon_0638.jpg</div>
+        </div>
+    
+        <div class="card">
+            <img src="raw_images/review_display/new_moon_0610.jpg" alt="new_moon_0610.jpg">
+            <div class="conf warning">Detected (Conf: 0.56)</div>
+            <div style="font-size: 11px; margin-top: 5px; color: #aaa;">new_moon_0610.jpg</div>
+        </div>
+    
+        <div class="card">
+            <img src="raw_images/review_display/new_moon_0604.jpg" alt="new_moon_0604.jpg">
+            <div class="conf background">Background (No Moon)</div>
+            <div style="font-size: 11px; margin-top: 5px; color: #aaa;">new_moon_0604.jpg</div>
+        </div>
+    
+        <div class="card">
+            <img src="raw_images/review_display/new_moon_0599.jpg" alt="new_moon_0599.jpg">
+            <div class="conf warning">Detected (Conf: 0.52)</div>
+            <div style="font-size: 11px; margin-top: 5px; color: #aaa;">new_moon_0599.jpg</div>
+        </div>
+    
+        <div class="card">
+            <img src="raw_images/review_display/new_moon_0573.jpg" alt="new_moon_0573.jpg">
+            <div class="conf warning">Detected (Conf: 0.60)</div>
+            <div style="font-size: 11px; margin-top: 5px; color: #aaa;">new_moon_0573.jpg</div>
+        </div>
+    
+        <div class="card">
+            <img src="raw_images/review_display/new_moon_0598.jpg" alt="new_moon_0598.jpg">
+            <div class="conf background">Background (No Moon)</div>
+            <div style="font-size: 11px; margin-top: 5px; color: #aaa;">new_moon_0598.jpg</div>
+        </div>
+    
+        <div class="card">
+            <img src="raw_images/review_display/new_moon_0605.jpg" alt="new_moon_0605.jpg">
+            <div class="conf background">Background (No Moon)</div>
+            <div style="font-size: 11px; margin-top: 5px; color: #aaa;">new_moon_0605.jpg</div>
+        </div>
+    
+        <div class="card">
+            <img src="raw_images/review_display/new_moon_0611.jpg" alt="new_moon_0611.jpg">
+            <div class="conf background">Background (No Moon)</div>
+            <div style="font-size: 11px; margin-top: 5px; color: #aaa;">new_moon_0611.jpg</div>
+        </div>
+    
+        <div class="card">
+            <img src="raw_images/review_display/new_moon_0639.jpg" alt="new_moon_0639.jpg">
+            <div class="conf background">Background (No Moon)</div>
+            <div style="font-size: 11px; margin-top: 5px; color: #aaa;">new_moon_0639.jpg</div>
+        </div>
+    
+        <div class="card">
+            <img src="raw_images/review_display/new_moon_0607.jpg" alt="new_moon_0607.jpg">
+            <div class="conf warning">Detected (Conf: 0.64)</div>
+            <div style="font-size: 11px; margin-top: 5px; color: #aaa;">new_moon_0607.jpg</div>
+        </div>
+    
+        <div class="card">
+            <img src="raw_images/review_display/new_moon_0613.jpg" alt="new_moon_0613.jpg">
+            <div class="conf background">Background (No Moon)</div>
+            <div style="font-size: 11px; margin-top: 5px; color: #aaa;">new_moon_0613.jpg</div>
+        </div>
+    
+        <div class="card">
+            <img src="raw_images/review_display/new_moon_0612.jpg" alt="new_moon_0612.jpg">
+            <div class="conf background">Background (No Moon)</div>
+            <div style="font-size: 11px; margin-top: 5px; color: #aaa;">new_moon_0612.jpg</div>
+        </div>
+    
+        <div class="card">
+            <img src="raw_images/review_display/new_moon_0606.jpg" alt="new_moon_0606.jpg">
+            <div class="conf background">Background (No Moon)</div>
+            <div style="font-size: 11px; margin-top: 5px; color: #aaa;">new_moon_0606.jpg</div>
+        </div>
+    
+        <div class="card">
+            <img src="raw_images/review_display/new_moon_0602.jpg" alt="new_moon_0602.jpg">
+            <div class="conf background">Background (No Moon)</div>
+            <div style="font-size: 11px; margin-top: 5px; color: #aaa;">new_moon_0602.jpg</div>
+        </div>
+    
+        <div class="card">
+            <img src="raw_images/review_display/new_moon_0616.jpg" alt="new_moon_0616.jpg">
+            <div class="conf background">Background (No Moon)</div>
+            <div style="font-size: 11px; margin-top: 5px; color: #aaa;">new_moon_0616.jpg</div>
+        </div>
+    
+        <div class="card">
+            <img src="raw_images/review_display/new_moon_0574.jpg" alt="new_moon_0574.jpg">
+            <div class="conf background">Background (No Moon)</div>
+            <div style="font-size: 11px; margin-top: 5px; color: #aaa;">new_moon_0574.jpg</div>
+        </div>
+    
+        <div class="card">
+            <img src="raw_images/review_display/new_moon_0575.jpg" alt="new_moon_0575.jpg">
+            <div class="conf background">Background (No Moon)</div>
+            <div style="font-size: 11px; margin-top: 5px; color: #aaa;">new_moon_0575.jpg</div>
+        </div>
+    
+        <div class="card">
+            <img src="raw_images/review_display/new_moon_0617.jpg" alt="new_moon_0617.jpg">
+            <div class="conf background">Background (No Moon)</div>
+            <div style="font-size: 11px; margin-top: 5px; color: #aaa;">new_moon_0617.jpg</div>
+        </div>
+    
+        <div class="card">
+            <img src="raw_images/review_display/new_moon_0603.jpg" alt="new_moon_0603.jpg">
+            <div class="conf background">Background (No Moon)</div>
+            <div style="font-size: 11px; margin-top: 5px; color: #aaa;">new_moon_0603.jpg</div>
+        </div>
+    
+        <div class="card">
+            <img src="raw_images/review_display/new_moon_0615.jpg" alt="new_moon_0615.jpg">
+            <div class="conf background">Background (No Moon)</div>
+            <div style="font-size: 11px; margin-top: 5px; color: #aaa;">new_moon_0615.jpg</div>
+        </div>
+    
+        <div class="card">
+            <img src="raw_images/review_display/new_moon_0601.jpg" alt="new_moon_0601.jpg">
+            <div class="conf background">Background (No Moon)</div>
+            <div style="font-size: 11px; margin-top: 5px; color: #aaa;">new_moon_0601.jpg</div>
+        </div>
+    
+        <div class="card">
+            <img src="raw_images/review_display/new_moon_0629.jpg" alt="new_moon_0629.jpg">
+            <div class="conf background">Background (No Moon)</div>
+            <div style="font-size: 11px; margin-top: 5px; color: #aaa;">new_moon_0629.jpg</div>
+        </div>
+    
+        <div class="card">
+            <img src="raw_images/review_display/new_moon_0588.jpg" alt="new_moon_0588.jpg">
+            <div class="conf clean">Detected (Conf: 0.77)</div>
+            <div style="font-size: 11px; margin-top: 5px; color: #aaa;">new_moon_0588.jpg</div>
+        </div>
+    
+        <div class="card">
+            <img src="raw_images/review_display/new_moon_0577.jpg" alt="new_moon_0577.jpg">
+            <div class="conf clean">Detected (Conf: 0.86)</div>
+            <div style="font-size: 11px; margin-top: 5px; color: #aaa;">new_moon_0577.jpg</div>
+        </div>
+    
+        <div class="card">
+            <img src="raw_images/review_display/new_moon_0576.jpg" alt="new_moon_0576.jpg">
+            <div class="conf clean">Detected (Conf: 0.83)</div>
+            <div style="font-size: 11px; margin-top: 5px; color: #aaa;">new_moon_0576.jpg</div>
+        </div>
+    
+        <div class="card">
+            <img src="raw_images/review_display/new_moon_0589.jpg" alt="new_moon_0589.jpg">
+            <div class="conf clean">Detected (Conf: 0.89)</div>
+            <div style="font-size: 11px; margin-top: 5px; color: #aaa;">new_moon_0589.jpg</div>
+        </div>
+    
+        <div class="card">
+            <img src="raw_images/review_display/new_moon_0628.jpg" alt="new_moon_0628.jpg">
+            <div class="conf clean">Detected (Conf: 0.92)</div>
+            <div style="font-size: 11px; margin-top: 5px; color: #aaa;">new_moon_0628.jpg</div>
+        </div>
+    
+        <div class="card">
+            <img src="raw_images/review_display/new_moon_0600.jpg" alt="new_moon_0600.jpg">
+            <div class="conf background">Background (No Moon)</div>
+            <div style="font-size: 11px; margin-top: 5px; color: #aaa;">new_moon_0600.jpg</div>
+        </div>
+    
+        <div class="card">
+            <img src="raw_images/review_display/new_moon_0614.jpg" alt="new_moon_0614.jpg">
+            <div class="conf background">Background (No Moon)</div>
+            <div style="font-size: 11px; margin-top: 5px; color: #aaa;">new_moon_0614.jpg</div>
+        </div>
+    
+        <div class="card">
+            <img src="raw_images/review_display/new_moon_0698.jpg" alt="new_moon_0698.jpg">
+            <div class="conf background">Background (No Moon)</div>
+            <div style="font-size: 11px; margin-top: 5px; color: #aaa;">new_moon_0698.jpg</div>
+        </div>
+    
+        <div class="card">
+            <img src="raw_images/review_display/new_moon_0673.jpg" alt="new_moon_0673.jpg">
+            <div class="conf background">Background (No Moon)</div>
+            <div style="font-size: 11px; margin-top: 5px; color: #aaa;">new_moon_0673.jpg</div>
+        </div>
+    
+        <div class="card">
+            <img src="raw_images/review_display/new_moon_0667.jpg" alt="new_moon_0667.jpg">
+            <div class="conf warning">Detected (Conf: 0.65)</div>
+            <div style="font-size: 11px; margin-top: 5px; color: #aaa;">new_moon_0667.jpg</div>
+        </div>
+    
+        <div class="card">
+            <img src="raw_images/review_display/new_moon_0707.jpg" alt="new_moon_0707.jpg">
+            <div class="conf background">Background (No Moon)</div>
+            <div style="font-size: 11px; margin-top: 5px; color: #aaa;">new_moon_0707.jpg</div>
+        </div>
+    
+        <div class="card">
+            <img src="raw_images/review_display/new_moon_0713.jpg" alt="new_moon_0713.jpg">
+            <div class="conf warning">Detected (Conf: 0.62)</div>
+            <div style="font-size: 11px; margin-top: 5px; color: #aaa;">new_moon_0713.jpg</div>
+        </div>
+    
+        <div class="card">
+            <img src="raw_images/review_display/new_moon_0712.jpg" alt="new_moon_0712.jpg">
+            <div class="conf background">Background (No Moon)</div>
+            <div style="font-size: 11px; margin-top: 5px; color: #aaa;">new_moon_0712.jpg</div>
+        </div>
+    
+        <div class="card">
+            <img src="raw_images/review_display/new_moon_0706.jpg" alt="new_moon_0706.jpg">
+            <div class="conf warning">Detected (Conf: 0.69)</div>
+            <div style="font-size: 11px; margin-top: 5px; color: #aaa;">new_moon_0706.jpg</div>
+        </div>
+    
+        <div class="card">
+            <img src="raw_images/review_display/new_moon_0666.jpg" alt="new_moon_0666.jpg">
+            <div class="conf background">Background (No Moon)</div>
+            <div style="font-size: 11px; margin-top: 5px; color: #aaa;">new_moon_0666.jpg</div>
+        </div>
+    
+        <div class="card">
+            <img src="raw_images/review_display/new_moon_0672.jpg" alt="new_moon_0672.jpg">
+            <div class="conf clean">Detected (Conf: 0.93)</div>
+            <div style="font-size: 11px; margin-top: 5px; color: #aaa;">new_moon_0672.jpg</div>
+        </div>
+    
+        <div class="card">
+            <img src="raw_images/review_display/new_moon_0699.jpg" alt="new_moon_0699.jpg">
+            <div class="conf warning">Detected (Conf: 0.52)</div>
+            <div style="font-size: 11px; margin-top: 5px; color: #aaa;">new_moon_0699.jpg</div>
+        </div>
+    
+        <div class="card">
+            <img src="raw_images/review_display/new_moon_0658.jpg" alt="new_moon_0658.jpg">
+            <div class="conf background">Background (No Moon)</div>
+            <div style="font-size: 11px; margin-top: 5px; color: #aaa;">new_moon_0658.jpg</div>
+        </div>
+    
+        <div class="card">
+            <img src="raw_images/review_display/new_moon_0664.jpg" alt="new_moon_0664.jpg">
+            <div class="conf clean">Detected (Conf: 0.70)</div>
+            <div style="font-size: 11px; margin-top: 5px; color: #aaa;">new_moon_0664.jpg</div>
+        </div>
+    
+        <div class="card">
+            <img src="raw_images/review_display/new_moon_0670.jpg" alt="new_moon_0670.jpg">
+            <div class="conf background">Background (No Moon)</div>
+            <div style="font-size: 11px; margin-top: 5px; color: #aaa;">new_moon_0670.jpg</div>
+        </div>
+    
+        <div class="card">
+            <img src="raw_images/review_display/new_moon_0710.jpg" alt="new_moon_0710.jpg">
+            <div class="conf background">Background (No Moon)</div>
+            <div style="font-size: 11px; margin-top: 5px; color: #aaa;">new_moon_0710.jpg</div>
+        </div>
+    
+        <div class="card">
+            <img src="raw_images/review_display/new_moon_0704.jpg" alt="new_moon_0704.jpg">
+            <div class="conf background">Background (No Moon)</div>
+            <div style="font-size: 11px; margin-top: 5px; color: #aaa;">new_moon_0704.jpg</div>
+        </div>
+    
+        <div class="card">
+            <img src="raw_images/review_display/new_moon_0705.jpg" alt="new_moon_0705.jpg">
+            <div class="conf warning">Detected (Conf: 0.56)</div>
+            <div style="font-size: 11px; margin-top: 5px; color: #aaa;">new_moon_0705.jpg</div>
+        </div>
+    
+        <div class="card">
+            <img src="raw_images/review_display/new_moon_0711.jpg" alt="new_moon_0711.jpg">
+            <div class="conf background">Background (No Moon)</div>
+            <div style="font-size: 11px; margin-top: 5px; color: #aaa;">new_moon_0711.jpg</div>
+        </div>
+    
+        <div class="card">
+            <img src="raw_images/review_display/new_moon_0671.jpg" alt="new_moon_0671.jpg">
+            <div class="conf background">Background (No Moon)</div>
+            <div style="font-size: 11px; margin-top: 5px; color: #aaa;">new_moon_0671.jpg</div>
+        </div>
+    
+        <div class="card">
+            <img src="raw_images/review_display/new_moon_0665.jpg" alt="new_moon_0665.jpg">
+            <div class="conf background">Background (No Moon)</div>
+            <div style="font-size: 11px; margin-top: 5px; color: #aaa;">new_moon_0665.jpg</div>
+        </div>
+    
+        <div class="card">
+            <img src="raw_images/review_display/new_moon_0659.jpg" alt="new_moon_0659.jpg">
+            <div class="conf clean">Detected (Conf: 0.84)</div>
+            <div style="font-size: 11px; margin-top: 5px; color: #aaa;">new_moon_0659.jpg</div>
+        </div>
+    
+        <div class="card">
+            <img src="raw_images/review_display/new_moon_0661.jpg" alt="new_moon_0661.jpg">
+            <div class="conf background">Background (No Moon)</div>
+            <div style="font-size: 11px; margin-top: 5px; color: #aaa;">new_moon_0661.jpg</div>
+        </div>
+    
+        <div class="card">
+            <img src="raw_images/review_display/new_moon_0675.jpg" alt="new_moon_0675.jpg">
+            <div class="conf clean">Detected (Conf: 0.91)</div>
+            <div style="font-size: 11px; margin-top: 5px; color: #aaa;">new_moon_0675.jpg</div>
+        </div>
+    
+        <div class="card">
+            <img src="raw_images/review_display/new_moon_0649.jpg" alt="new_moon_0649.jpg">
+            <div class="conf background">Background (No Moon)</div>
+            <div style="font-size: 11px; margin-top: 5px; color: #aaa;">new_moon_0649.jpg</div>
+        </div>
+    
+        <div class="card">
+            <img src="raw_images/review_display/new_moon_0715.jpg" alt="new_moon_0715.jpg">
+            <div class="conf background">Background (No Moon)</div>
+            <div style="font-size: 11px; margin-top: 5px; color: #aaa;">new_moon_0715.jpg</div>
+        </div>
+    
+        <div class="card">
+            <img src="raw_images/review_display/new_moon_0701.jpg" alt="new_moon_0701.jpg">
+            <div class="conf background">Background (No Moon)</div>
+            <div style="font-size: 11px; margin-top: 5px; color: #aaa;">new_moon_0701.jpg</div>
+        </div>
+    
+        <div class="card">
+            <img src="raw_images/review_display/new_moon_0729.jpg" alt="new_moon_0729.jpg">
+            <div class="conf background">Background (No Moon)</div>
+            <div style="font-size: 11px; margin-top: 5px; color: #aaa;">new_moon_0729.jpg</div>
+        </div>
+    
+        <div class="card">
+            <img src="raw_images/review_display/new_moon_0728.jpg" alt="new_moon_0728.jpg">
+            <div class="conf background">Background (No Moon)</div>
+            <div style="font-size: 11px; margin-top: 5px; color: #aaa;">new_moon_0728.jpg</div>
+        </div>
+    
+        <div class="card">
+            <img src="raw_images/review_display/new_moon_0700.jpg" alt="new_moon_0700.jpg">
+            <div class="conf background">Background (No Moon)</div>
+            <div style="font-size: 11px; margin-top: 5px; color: #aaa;">new_moon_0700.jpg</div>
+        </div>
+    
+        <div class="card">
+            <img src="raw_images/review_display/new_moon_0714.jpg" alt="new_moon_0714.jpg">
+            <div class="conf background">Background (No Moon)</div>
+            <div style="font-size: 11px; margin-top: 5px; color: #aaa;">new_moon_0714.jpg</div>
+        </div>
+    
+        <div class="card">
+            <img src="raw_images/review_display/new_moon_0648.jpg" alt="new_moon_0648.jpg">
+            <div class="conf background">Background (No Moon)</div>
+            <div style="font-size: 11px; margin-top: 5px; color: #aaa;">new_moon_0648.jpg</div>
+        </div>
+    
+        <div class="card">
+            <img src="raw_images/review_display/new_moon_0674.jpg" alt="new_moon_0674.jpg">
+            <div class="conf clean">Detected (Conf: 0.85)</div>
+            <div style="font-size: 11px; margin-top: 5px; color: #aaa;">new_moon_0674.jpg</div>
+        </div>
+    
+        <div class="card">
+            <img src="raw_images/review_display/new_moon_0660.jpg" alt="new_moon_0660.jpg">
+            <div class="conf clean">Detected (Conf: 0.91)</div>
+            <div style="font-size: 11px; margin-top: 5px; color: #aaa;">new_moon_0660.jpg</div>
+        </div>
+    
+        <div class="card">
+            <img src="raw_images/review_display/new_moon_0689.jpg" alt="new_moon_0689.jpg">
+            <div class="conf background">Background (No Moon)</div>
+            <div style="font-size: 11px; margin-top: 5px; color: #aaa;">new_moon_0689.jpg</div>
+        </div>
+    
+        <div class="card">
+            <img src="raw_images/review_display/new_moon_0676.jpg" alt="new_moon_0676.jpg">
+            <div class="conf clean">Detected (Conf: 0.91)</div>
+            <div style="font-size: 11px; margin-top: 5px; color: #aaa;">new_moon_0676.jpg</div>
+        </div>
+    
+        <div class="card">
+            <img src="raw_images/review_display/new_moon_0662.jpg" alt="new_moon_0662.jpg">
+            <div class="conf background">Background (No Moon)</div>
+            <div style="font-size: 11px; margin-top: 5px; color: #aaa;">new_moon_0662.jpg</div>
+        </div>
+    
+        <div class="card">
+            <img src="raw_images/review_display/new_moon_0702.jpg" alt="new_moon_0702.jpg">
+            <div class="conf background">Background (No Moon)</div>
+            <div style="font-size: 11px; margin-top: 5px; color: #aaa;">new_moon_0702.jpg</div>
+        </div>
+    
+        <div class="card">
+            <img src="raw_images/review_display/new_moon_0716.jpg" alt="new_moon_0716.jpg">
+            <div class="conf warning">Detected (Conf: 0.64)</div>
+            <div style="font-size: 11px; margin-top: 5px; color: #aaa;">new_moon_0716.jpg</div>
+        </div>
+    
+        <div class="card">
+            <img src="raw_images/review_display/new_moon_0717.jpg" alt="new_moon_0717.jpg">
+            <div class="conf warning">Detected (Conf: 0.52)</div>
+            <div style="font-size: 11px; margin-top: 5px; color: #aaa;">new_moon_0717.jpg</div>
+        </div>
+    
+        <div class="card">
+            <img src="raw_images/review_display/new_moon_0703.jpg" alt="new_moon_0703.jpg">
+            <div class="conf clean">Detected (Conf: 0.96)</div>
+            <div style="font-size: 11px; margin-top: 5px; color: #aaa;">new_moon_0703.jpg</div>
+        </div>
+    
+        <div class="card">
+            <img src="raw_images/review_display/new_moon_0663.jpg" alt="new_moon_0663.jpg">
+            <div class="conf clean">Detected (Conf: 0.85)</div>
+            <div style="font-size: 11px; margin-top: 5px; color: #aaa;">new_moon_0663.jpg</div>
+        </div>
+    
+        <div class="card">
+            <img src="raw_images/review_display/new_moon_0677.jpg" alt="new_moon_0677.jpg">
+            <div class="conf background">Background (No Moon)</div>
+            <div style="font-size: 11px; margin-top: 5px; color: #aaa;">new_moon_0677.jpg</div>
+        </div>
+    
+        <div class="card">
+            <img src="raw_images/review_display/new_moon_0688.jpg" alt="new_moon_0688.jpg">
+            <div class="conf background">Background (No Moon)</div>
+            <div style="font-size: 11px; margin-top: 5px; color: #aaa;">new_moon_0688.jpg</div>
+        </div>
+    
+    </div>
+</body>
+</html>

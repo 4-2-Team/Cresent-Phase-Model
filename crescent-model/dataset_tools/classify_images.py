@@ -25,7 +25,7 @@ transform = transforms.Compose([
 categories = weights.meta["categories"]
 
 # Find all images
-img_files = glob.glob('crescent_dataset/images/*/*.jpg')
+img_files = glob.glob('raw_images/new_downloads/*.jpg')
 print(f"Analyzing {len(img_files)} images...")
 
 results = []
