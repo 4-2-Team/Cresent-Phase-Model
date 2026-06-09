@@ -22,6 +22,14 @@ wrong_prefixes = [
     "nasa_55d4d52a3e8a", # Analog clock (Jupiter / Saturn)
     "nasa_44f35f3473ce", # Jupiter / Saturn
     "nasa_7a8cba3635bb", # Parachute landing
+    "nasa_0bf00c9dd111", # Non-crescent / bad data
+    "wiki_0acf411e59fc", # Non-crescent / bad data
+    "moon_32_jpg",       # Non-crescent / bad data
+    "moon_91_jpg",       # Non-crescent / bad data
+    "moon_96_jpg",       # Non-crescent / bad data
+    "nasa_25b908d7267e", # Non-crescent / bad data
+    "nasa_3a563fbfbd9b", # Non-crescent / bad data
+    "moon_19_jpg",       # Non-crescent / bad data
 ]
 
 deleted_count = 0
