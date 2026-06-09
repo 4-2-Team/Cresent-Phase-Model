@@ -18,44 +18,51 @@ def find_missed():
         shutil.rmtree(output_dir)
     os.makedirs(output_dir, exist_ok=True)
 
-    print("Scanning test split for missed detections...")
+    splits = ['train', 'val', 'test']
+
+    print("Scanning dataset splits for missed detections...")
     
-    test_images = glob.glob('crescent_dataset/images/test/*.jpg')
-    missed_count = 0
-    total_labeled = 0
-
-    for img_path in test_images:
-        basename = os.path.basename(img_path)
-        name_no_ext, _ = os.path.splitext(basename)
+    for split in splits:
+        split_output_dir = os.path.join(output_dir, split)
+        os.makedirs(split_output_dir, exist_ok=True)
         
-        # Check corresponding label file
-        lbl_path = f"crescent_dataset/labels/test/{name_no_ext}.txt"
+        img_dir = f'crescent_dataset/images/{split}'
+        images = glob.glob(os.path.join(img_dir, '*.jpg'))
         
-        # If label file doesn't exist or is empty, it's a background image (no crescent)
-        is_labeled_positive = False
-        if os.path.exists(lbl_path) and os.path.getsize(lbl_path) > 0:
-            is_labeled_positive = True
-            total_labeled += 1
+        missed_count = 0
+        total_labeled = 0
+        
+        print(f"\n--- Scanning {split.upper()} Split ---")
+        for img_path in images:
+            basename = os.path.basename(img_path)
+            name_no_ext, _ = os.path.splitext(basename)
             
-        if not is_labeled_positive:
-            continue
+            # Check corresponding label file
+            lbl_path = f"crescent_dataset/labels/{split}/{name_no_ext}.txt"
+            
+            # If label file doesn't exist or is empty, skip
+            is_labeled_positive = False
+            if os.path.exists(lbl_path) and os.path.getsize(lbl_path) > 0:
+                is_labeled_positive = True
+                total_labeled += 1
+                
+            if not is_labeled_positive:
+                continue
 
-        # Run prediction on the image
-        results = model.predict(source=img_path, conf=0.5, iou=0.45, verbose=False)
-        boxes = results[0].boxes
-        
-        # If no boxes detected, it's a missed detection (False Negative)
-        if len(boxes) == 0:
-            missed_count += 1
-            dest_path = os.path.join(output_dir, basename)
-            shutil.copy(img_path, dest_path)
-            print(f"Missed: {basename} (copied to {output_dir})")
+            # Run prediction on the image
+            results = model.predict(source=img_path, conf=0.5, iou=0.45, verbose=False)
+            boxes = results[0].boxes
+            
+            # If no boxes detected, it's a missed detection (False Negative)
+            if len(boxes) == 0:
+                missed_count += 1
+                dest_path = os.path.join(split_output_dir, basename)
+                shutil.copy(img_path, dest_path)
+                print(f"  Missed in {split}: {basename}")
 
-    print("\n================ MISSED DETECTIONS REPORT ================")
-    print(f"Total labeled crescent images in test set: {total_labeled}")
-    print(f"Total missed by model (False Negatives): {missed_count}")
-    print(f"Missed images saved to: {output_dir}")
-    print("==========================================================")
+        print(f"Summary for {split.upper()}: Labeled={total_labeled}, Missed={missed_count} ({missed_count/total_labeled*100:.2f}%)")
+
+    print(f"\nAll missed images saved in subdirectories at: {output_dir}")
 
 if __name__ == '__main__':
     find_missed()
